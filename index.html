@@ -1,70 +1,82 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="DawadmiFix بنشر وميكانيك متنقل في الدوادمي وضواحيها. إصلاح الإطارات وصيانة السيارات والشاحنات والمعدات الثقيلة في موقعك. اتصل الآن.">
-  <meta name="theme-color" content="#101820">
-  <title>بنشر وميكانيك متنقل | DawadmiFix</title>
-  <style>
-    :root{--bg:#0b1118;--panel:#141e29;--yellow:#ffc928;--blue:#2799d6;--text:#f7f8fa;--muted:#c3ccd5}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
-    header{background:#101820;border-bottom:1px solid #293644;position:sticky;top:0;z-index:5}
-    .nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0}.brand{font-weight:900;font-size:18px}.brand b{color:var(--yellow)}.navlinks{display:flex;gap:18px;font-size:14px;color:var(--muted)}
-    .hero{padding:70px 0 60px;background:radial-gradient(ellipse at 80% 10%,#173b52 0,transparent 48%),linear-gradient(135deg,#101820,#0b1118)}
-    .tag{display:inline-block;border:1px solid #596675;border-radius:30px;padding:5px 13px;color:var(--yellow);font-size:14px}
-    h1{font-size:clamp(34px,7vw,58px);line-height:1.25;margin:20px 0 12px}h1 span{color:var(--yellow)}.lead{font-size:18px;color:var(--muted);max-width:720px}
-    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:800;background:var(--yellow);color:#151515}.btn.alt{background:var(--blue);color:white}.btn.ghost{background:transparent;border:1px solid #647282;color:white}
-    section{padding:48px 0}.section-title{font-size:29px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 25px}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{background:var(--panel);border:1px solid #293644;border-radius:16px;padding:20px}.card .ico{font-size:28px}.card h3{margin:7px 0;color:var(--yellow)}.card p{margin:0;color:var(--muted)}
-    .area{background:#111b25;border-block:1px solid #293644}.contact{background:linear-gradient(135deg,#172b39,#111923);border:1px solid #314455;border-radius:18px;padding:28px;text-align:center}
-    footer{padding:25px 0;color:var(--muted);border-top:1px solid #293644;text-align:center;font-size:14px}
-    .small{font-size:13px;color:var(--muted)}@media(max-width:650px){.navlinks{display:none}.hero{padding:48px 0}.lead{font-size:16px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بنشر وميكانيك متنقل | الدوادمي</title>
+<meta name="description" content="بنشر وميكانيك متنقل في الدوادمي وضواحيها والطرق الخارجية. متواجدون 24 ساعة.">
+<style>
+:root{--bg:#0b1220;--card:#121c2d;--text:#f8fafc;--muted:#b8c2d1;--accent:#f59e0b;--green:#20c997;--line:#243247}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f5f7fa;color:#101827;line-height:1.7}
+.wrap{max-width:720px;margin:auto;background:#fff;min-height:100vh}
+.hero{background:linear-gradient(145deg,#0b1220,#17263c);color:#fff;padding:34px 20px 28px;text-align:center}
+.badge{display:inline-block;background:#f59e0b;color:#111827;font-weight:800;padding:5px 12px;border-radius:999px;font-size:13px}
+.hero h1{font-size:29px;margin:14px 0 8px}.hero p{color:#d5deea;margin:0 auto 22px;max-width:560px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{display:block;text-decoration:none;padding:13px 10px;border-radius:12px;font-weight:800;text-align:center}
+.call{background:#f59e0b;color:#111827}.wa{background:#20c997;color:#06281e}
+section{padding:25px 18px}.title{font-size:22px;margin:0 0 15px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#f8fafc;border:1px solid #e5eaf0;border-radius:16px;padding:16px}.icon{font-size:25px}.card b{display:block;margin-top:5px}.card span{color:#667085;font-size:13px}
+.cover{background:#0f1b2b;color:white}.cover .title{color:white}.areas{display:flex;flex-wrap:wrap;gap:8px}.area{border:1px solid #33445d;background:#17263a;padding:7px 11px;border-radius:999px;font-size:13px;color:#e5edf7}
+.contact{background:#fff7e6}.phone{display:block;color:#172033;text-decoration:none;font-size:19px;font-weight:900;padding:8px 0}
+.footer{text-align:center;padding:22px;color:#667085;font-size:12px;border-top:1px solid #e5e7eb}
+.sticky{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);width:min(680px,calc(100% - 24px));display:grid;grid-template-columns:1fr 1fr;gap:8px;z-index:10}
+.sticky a{box-shadow:0 8px 25px #0002}
+@media(max-width:420px){.hero h1{font-size:25px}.grid{grid-template-columns:1fr}.actions{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-<header><div class="wrap nav">
-  <a class="brand" href="#"><b>DawadmiFix</b> 🚗🔧</a>
-  <nav class="navlinks"><a href="#services">خدماتنا</a><a href="#areas">مناطق الخدمة</a><a href="#contact">اتصل بنا</a></nav>
-  <a class="btn" href="tel:0558488531">اتصل الآن</a>
-</div></header>
-<main>
-  <div class="hero"><div class="wrap">
-    <span class="tag">الدوادمي | نجيك وين ما كنت</span>
-    <h1>بنشر وميكانيك متنقل<br><span>DawadmiFix</span> 🚗🔧</h1>
-    <p class="lead">بنشر سفري وميكانيكا متنقلة للسيارات والشاحنات والمعدات الثقيلة. نصل إلى موقعك داخل الدوادمي وضواحيها وعلى الطرق الخارجية، حسب الموقع وتوفر الخدمة.</p>
-    <div class="actions">
-      <a class="btn" href="tel:0558488531">📞 اتصال 0558488531</a>
-      <a class="btn alt" href="https://wa.me/966558488531">واتساب</a>
-      <a class="btn ghost" href="https://maps.app.goo.gl/ZHFUw8digVWpmAdt6?g_st=ic" target="_blank" rel="noopener">موقعنا على الخرائط</a>
-    </div>
-  </div></div>
-  <section id="services"><div class="wrap">
-    <h2 class="section-title">خدماتنا</h2><p class="sub">خدمات ميدانية للسيارات والمركبات والمعدات.</p>
-    <div class="grid">
-      <article class="card"><div class="ico">🛞</div><h3>البنشر والكفرات</h3><p>إصلاح ثقوب الإطارات، تركيب وتبديل الكفرات، وخدمة كفرات السيارات والشاحنات والدينات والشيولات.</p></article>
-      <article class="card"><div class="ico">🚛</div><h3>الشاحنات والتريلات</h3><p>خدمات ميكانيكا متنقلة، تغيير الزيوت، تشحيم الصناديق، وتغيير البيرنقات والهوبات.</p></article>
-      <article class="card"><div class="ico">🔋</div><h3>الكهرباء والبطاريات</h3><p>اشتراك وتشغيل البطاريات وتغييرها، وصيانة السيارات الصغيرة والكبيرة.</p></article>
-      <article class="card"><div class="ico">🔧</div><h3>الميكانيكا</h3><p>صيانة محركات الديزل والبنزين وخدمات الميكانيكا المتنقلة حسب نوع العطل.</p></article>
-      <article class="card"><div class="ico">🚜</div><h3>المعدات الثقيلة</h3><p>خدمة الشيولات والبوبكات والقلابات والبوكلينات ومعدات العمل.</p></article>
-      <article class="card"><div class="ico">🚙</div><h3>خدمة الطريق</h3><p>نصل إلى موقعك للمساعدة في الأعطال وخدمات الإطارات والصيانة الميدانية.</p></article>
-    </div>
-  </div></section>
-  <section class="area" id="areas"><div class="wrap">
-    <h2 class="section-title">مناطق الخدمة</h2>
-    <p class="sub">الدوادمي وضواحيها والطرق الخارجية، وتشمل المناطق المحيطة مثل البجادية وساجر ونبرة وعروى بحسب الموقع وتوفر الخدمة.</p>
-  </div></section>
-  <section id="contact"><div class="wrap"><div class="contact">
-    <h2 class="section-title">تحتاج بنشر أو ميكانيكي متنقل؟</h2>
-    <p class="sub">تواصل معنا واشرح موقعك ونوع المركبة والعطل.</p>
-    <div class="actions" style="justify-content:center">
-      <a class="btn" href="tel:0558488531">اتصل 0558488531</a>
-      <a class="btn alt" href="tel:0549624546">اتصل 0549624546</a>
-      <a class="btn ghost" href="https://wa.me/966558488531">راسلنا واتساب</a>
-    </div>
-    <p class="small">متاحون 24 ساعة بحسب التوفر الفعلي.</p>
-  </div></div></section>
-</main>
-<footer><div class="wrap">© DawadmiFix | بنشر وميكانيك متنقل — الدوادمي</div></footer>
-</body></html>
+<div class="wrap">
+<header class="hero">
+  <span class="badge">متواجدون 24 ساعة</span>
+  <h1>بنشر وميكانيك متنقل</h1>
+  <p>نصل إليك في موقعك داخل الدوادمي وضواحيها والطرق الخارجية، أمام المنزل أو في موقع العمل أو على الطريق.</p>
+  <div class="actions">
+    <a class="btn call" href="tel:0558488531">📞 اتصل الآن</a>
+    <a class="btn wa" href="https://wa.me/966558488531" target="_blank" rel="noopener">💬 واتساب</a>
+  </div>
+</header>
+
+<section>
+  <h2 class="title">خدماتنا</h2>
+  <div class="grid">
+    <div class="card"><div class="icon">🛞</div><b>بنشر متنقل</b><span>خدمة تصل إليك في موقعك</span></div>
+    <div class="card"><div class="icon">🔧</div><b>ميكانيك متنقل</b><span>مساعدة ميدانية للأعطال</span></div>
+    <div class="card"><div class="icon">🔋</div><b>خدمة البطارية</b><span>مساعدة عند تعطل السيارة</span></div>
+    <div class="card"><div class="icon">🚗</div><b>خدمة طوارئ</b><span>على مدار 24 ساعة</span></div>
+  </div>
+</section>
+
+<section class="cover">
+  <h2 class="title">مناطق الخدمة</h2>
+  <div class="areas">
+    <span class="area">الدوادمي</span><span class="area">نبرة</span><span class="area">البجادية</span>
+    <span class="area">ساجر</span><span class="area">عروى</span><span class="area">الضواحي</span>
+    <span class="area">الطرق الخارجية</span><span class="area">المناطق المحيطة</span>
+  </div>
+</section>
+
+<section>
+  <h2 class="title">كيف نساعدك؟</h2>
+  <div class="card">
+    <b>1. تواصل معنا</b><span>اتصل أو أرسل موقعك عبر واتساب.</span>
+    <b>2. وضّح العطل</b><span>أخبرنا بنوع المشكلة وموقع السيارة.</span>
+    <b>3. نصل إليك</b><span>نرسل الخدمة المتنقلة إلى موقعك.</span>
+  </div>
+</section>
+
+<section class="contact">
+  <h2 class="title">للطلب والاستفسار</h2>
+  <a class="phone" href="tel:0558488531">0558488531</a>
+  <a class="phone" href="tel:0549624546">0549624546</a>
+  <a class="btn wa" href="https://wa.me/966558488531" target="_blank" rel="noopener">💬 تواصل معنا عبر واتساب</a>
+</section>
+
+<footer class="footer">بنشر وميكانيك متنقل — خدمة منطقة متنقلة في الدوادمي وضواحيها والطرق الخارجية</footer>
+</div>
+<div class="sticky">
+  <a class="btn call" href="tel:0558488531">📞 اتصال سريع</a>
+  <a class="btn wa" href="https://wa.me/966558488531" target="_blank" rel="noopener">💬 واتساب</a>
+</div>
+</body>
+</html>
